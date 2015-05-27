@@ -6,7 +6,7 @@ This is a public repository for all knowledge concerning [Pony Clicker](http://b
 
 Featured Articles
 1. Buildings
-* Upgrades
+** Upgrades
 * Achievements
 * Cupcakes (Prestige)
 * Pinkiepocalypse
