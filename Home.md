@@ -5,8 +5,8 @@ This is a public repository for all knowledge concerning [Pony Clicker](http://b
 ## Featured Articles
 * [[Buildings]]
 * [[Upgrades]]
-* Achievements
-* Cupcakes (Prestige)
+* [[Achievements]]
+* [[Cupcakes (Prestige)]]
 * Pinkiepocalypse
 * Strategies
 * Update History
