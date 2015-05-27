@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Buildings**
 
-In Pony Clicker, **Ponies**, **Friendships**, **Buildings**, and Upgrades can be purchased from **Sugarcube Corner**. All smile generation in the game is created through interactions between ponies, friendships, and unique building types. *Note: __SPS__ stands for __Smiles Per Second__*.
+In Pony Clicker, **Ponies**, **Friendships**, **Buildings**, and **[[Upgrades]]** can be purchased from **Sugarcube Corner**. All smile generation in the game is created through interactions between ponies, friendships, and unique building types. *Note: __SPS__ stands for __Smiles Per Second__*.
 
 
 ## Pony
