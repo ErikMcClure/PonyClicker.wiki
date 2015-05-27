@@ -5,5 +5,5 @@ Upgrades can be purchased from Sugarcube Corner and usually provide a passive SP
 > SPS = ((Base SPS + Store bonus SPS)&times;(Store % bonus) + Global bonus SPS)&times;(Global % bonus)&times;(Muffin % bonus)&times;(Cupcake % bonus)
 
 ID | Upgrade | Cost | Effect |  Additional Notes 
----| --- | ---:| --- | ---
+---:| --- | ---:| --- | ---
 1|Booping Assistant|600|Booping gets +1 SPB for every pony you have|
