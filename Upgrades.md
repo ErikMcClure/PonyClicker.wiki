@@ -4,8 +4,8 @@ Upgrades can be purchased from Sugarcube Corner and usually provide a passive SP
 
 > SPS = ((Base SPS + Store bonus SPS)&times;(Store % bonus) + Global bonus SPS)&times;(Global % bonus)&times;(Muffin % bonus)&times;(Cupcake % bonus)
 
-ID | Upgrade | Cost | Effect |  Additional Notes 
----:| --- | ---:| --- | ---
+ID | Upgrade | Cost | Effect
+---:| --- | ---:| ---
 1|Booping Assistants|600|Booping gets +1 SPB for every pony you have.|
 2|Friendship is Booping|7000|Booping gets +1 SPB for every friendship you have.|
 3|Ticklish Cursors|80000|Booping gets 1% of your SPS.|
